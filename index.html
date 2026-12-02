@@ -166,6 +166,47 @@ main{padding:28px 32px 60px;min-width:0}.pagehead{display:flex;justify-content:s
 @media(max-width:950px){.pendgrid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.phase{grid-template-columns:1fr;gap:4px}.heat{grid-template-rows:repeat(5,52px) 28px}.dec{grid-template-columns:34px 1fr}}
 @media print{.subpage{display:block!important}.subtabs,.seg,.ctrlrow{display:none!important}}
 
+/* ===== Revised Phase 2: scenario, ops, engineering, KSF, roadmap, ratings ===== */
+input[type=range]{accent-color:var(--red);width:230px;height:4px}
+.slider{display:flex;align-items:center;gap:12px}.slider b{min-width:64px;font-variant-numeric:tabular-nums}
+.gantt{--lab:250px;overflow-x:auto}
+.ghead,.grow{display:grid;grid-template-columns:var(--lab) 1fr;min-width:900px}
+.ghead{position:sticky;top:0;font-size:10px;font-weight:800;letter-spacing:.08em;color:#8a919b;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:6px}
+.gmonths{display:grid;grid-template-columns:repeat(10,1fr)}
+.gmonths span{padding-left:6px;border-left:1px solid var(--line)}
+.grow{align-items:center;border-bottom:1px solid #f0f1f3;padding:7px 0;font-size:12px}
+.grow .glab b{display:block;font-size:12px}.grow .glab small{color:var(--muted);font-size:10px}
+.gtrack{position:relative;height:22px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(10% - 1px),#eef0f3 calc(10% - 1px),#eef0f3 10%)}
+.gbar{position:absolute;top:3px;height:16px;border-radius:5px;min-width:6px;animation:growX .8s cubic-bezier(.2,.7,.2,1) .15s backwards;transform-origin:left}
+.gbar.p3{background:var(--red)}.gbar.p4{background:#20242b}
+.gms{position:absolute;top:2px;width:16px;height:16px;transform:translateX(-8px) rotate(45deg);background:var(--yellow);border:2px solid #3d2f00;border-radius:3px}
+.gnote{font-size:10px;color:#4d5661;position:absolute;top:4px;white-space:nowrap}
+.ksfwrap td:first-child{width:150px}
+.zone{height:14px;border-radius:7px;position:relative;background:linear-gradient(90deg,#e6e9ed 0 35%,#cfe9dc 35% 66%,#f6d9dd 66% 100%)}
+.zone i{position:absolute;top:-4px;width:4px;height:22px;background:var(--ink);border-radius:2px;transition:left .15s}
+.simout{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.simout div{background:#f7f8fa;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.simout strong{display:block;font-size:20px;letter-spacing:-.03em}.simout span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;font-weight:700}
+.loop{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.loop>div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:10px;padding:14px;box-shadow:var(--shadow)}
+.loop b{display:block;font-size:13px;margin:2px 0 6px}.loop p{margin:0;font-size:11px;color:#4d5661}.loop small{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--red)}
+.ladder{display:grid;gap:10px}
+.lvl{display:grid;grid-template-columns:150px 1fr 1fr;gap:14px;border:1px solid var(--line);border-left-width:6px;border-radius:10px;padding:12px 14px;background:#fff;font-size:12px}
+.lvl b{display:block;font-size:13px}.lvl small{color:var(--muted)}
+.lvl.l0{border-left-color:#16845b}.lvl.l1{border-left-color:#f4c542}.lvl.l2{border-left-color:#e8892b}.lvl.l3{border-left-color:var(--red)}
+.pb{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:12px}
+.pb dt{font-weight:800;color:var(--red);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}.pb dd{margin:0 0 6px;color:#3a424d}
+.tplate{background:#f7f8fa;border:1px dashed #cfd3d9;border-radius:10px;padding:12px 14px;font-size:12px;color:#3a424d;margin-top:8px}
+.statuspill{display:inline-block;padding:5px 12px;border-radius:20px;font-weight:800;font-size:12px}
+.st-g{background:#e4f5ed;color:var(--green)}.st-y{background:#fff4d3;color:var(--amber)}.st-o{background:#ffe6cc;color:#a14a00}.st-r{background:#f9d9de;color:var(--red)}.st-n{background:#eceef1;color:#59616d}
+.checks label{display:flex;gap:8px;align-items:center;font-size:12px;margin-top:10px;cursor:pointer}
+.checks input{accent-color:var(--red);width:16px;height:16px}
+.raci td,.raci th{text-align:center}.raci td:first-child,.raci th:first-child{text-align:left}
+.raci .A{background:#f9d9de;font-weight:800;color:var(--red)}.raci .R{background:#fff4d3;font-weight:800}.raci .C,.raci .I{color:#69717d}
+@media(max-width:950px){.loop{grid-template-columns:1fr}.lvl{grid-template-columns:1fr}.pb{grid-template-columns:1fr}.simout{grid-template-columns:1fr}.gantt{--lab:170px}}
+@media(min-width:1001px){.side{position:sticky;top:66px;align-self:start;max-height:calc(100vh - 66px);overflow-y:auto}}
+.lvl small{display:block;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+
 /* ===== Load-up splash, entrance and motion polish ===== */
 html.splash-on,html.splash-on body{overflow:hidden}
 html.splash-on .app{opacity:0;animation:appFail 0s 9s forwards}
@@ -245,6 +286,7 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 <button data-page="win"><span class="ico">★</span>How we win</button>
 <button data-page="gtm"><span class="ico">➚</span>Go-to-market plan</button>
 <div class="navlabel" style="padding-top:20px">FINAL BUSINESS CASE</div>
+<button data-page="rec"><span class="ico">⚑</span>Recommendation & investment</button>
 <button class="navparent" data-page="fin"><span class="ico">▣</span>Financials<span class="chev">▸</span></button>
 <div class="subnav" id="subnav-fin" data-group="fin">
 <button data-sub="fin-overview" data-parent="fin">Overview</button>
@@ -254,8 +296,17 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 <button data-sub="fin-scen" data-parent="fin">Scenarios</button>
 <button data-sub="fin-assump" data-parent="fin">Assumptions</button>
 </div>
+<button data-page="inflation"><span class="ico">↗</span>Scenario: motor inflation</button>
 <button data-page="launch"><span class="ico">➤</span>Launch plan</button>
+<div class="navlabel" style="padding-top:20px">FUNCTIONAL PLANS</div>
+<button data-page="procure"><span class="ico">⛭</span>Procurement</button>
+<button data-page="ops"><span class="ico">⚙</span>Operations</button>
+<button data-page="eng"><span class="ico">✎</span>Engineering</button>
+<div class="navlabel" style="padding-top:20px">EXECUTION</div>
+<button data-page="ksf"><span class="ico">◎</span>Key success factors</button>
+<button data-page="roadmap"><span class="ico">▭</span>Phase 3–4 roadmap</button>
 <button data-page="risk"><span class="ico">⚠</span>Risk mitigation</button>
+<button data-page="ratings"><span class="ico">★</span>Ratings & reviews plan</button>
 <button data-page="team"><span class="ico">☰</span>Team & phase status</button>
 </nav><div class="sidefoot"><b>Research integrity</b><br>Illustrative VOC figures are the results of a 300-student survey pulled from accross 4 major college towns, specifically those similar to the city-integrated design of UW-Madison. Phase 1 document findings are separately identified where available.</div></aside>
 <main>
@@ -617,8 +668,7 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 <div class="card"><div class="kpi-label">Base-case NPV</div><div class="kpi">$1.92M</div><div class="kpi-note">Pays back 1.9 years after launch</div></div>
 </div>
 
-<div class="callout" style="margin-bottom:16px"><b>Status:</b> decisions 1–4 are confirmed. Decisions 5–7 are being finalized and will be added here as the team confirms them.</div>
-
+<div class="callout" style="margin-bottom:16px"><b>Status:</b> all eight decisions are confirmed in the revised Phase 2 final business case (12/1/26).</div>
 <div class="dec"><div class="decnum">1</div><div>
 <div class="dechead"><h3>Approve a conditional GO into Phase 3 and launch the Full eBike only</h3><span class="tag green">Confirmed</span></div>
 <div class="decask"><span>THE ASK</span>100% Full eBike</div>
@@ -629,7 +679,6 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 </ul>
 <div class="decev">Evidence: <button class="linkbtn" onclick="showPage('fin','fin-scen')">Scenarios</button><button class="linkbtn" onclick="showPage('fin','fin-unit')">Unit economics</button><button class="linkbtn" onclick="showPage('risk')">Risk mitigation</button></div>
 </div></div>
-
 <div class="dec"><div class="decnum">2</div><div>
 <div class="dechead"><h3>Approve the remaining Phase 3 and Phase 4 funding</h3><span class="tag green">Confirmed</span></div>
 <div class="decask"><span>THE ASK</span>$230,888 one-time investment (NRE + capital)</div>
@@ -640,17 +689,7 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 </ul>
 <div class="decev">Evidence: <button class="linkbtn" onclick="showPage('fin','fin-invest')">Investment</button><button class="linkbtn" onclick="showPage('fin','fin-capital')">Components &amp; capital</button></div>
 </div></div>
-
-<div class="dec"><div class="decnum">3</div><div>
-<div class="dechead"><h3>Approve the proposed personal investment</h3><span class="tag amber">Detail being added</span></div>
-<div class="decask"><span>THE ASK</span>50% TBone · 10% each team member (50%)</div>
-<ul>
-<li>Proposed split: TBone funds 50% and each of the five team members funds 10%.</li>
-<li>Supporting detail for this decision will be added here once the team finalizes it.</li>
-</ul>
-<div class="decev">Evidence: <button class="linkbtn" onclick="showPage('team')">Team &amp; phase status</button></div>
-</div></div>
-
+<div class="dec"><div class="decnum">3</div><div><div class="dechead"><h3>Approve the proposed personal investment</h3><span class="tag green">Confirmed</span></div><div class="decask"><span>THE ASK</span>50% TBone · 10% each team member (50%)</div><ul><li>Of the $230,888 remaining investment, President TBone contributes 50% ($115,444) and each of the five team members contributes 10% ($23,088.80), 50% in total.</li><li>This is a proposed commitment, subject to agreement. Prior spending and additional working capital are financed separately.</li><li>We are students building a product we would use ourselves, and this is a commitment we are not making lightly.</li></ul><div class="decev">Evidence: <button class="linkbtn" onclick="showPage('rec')">Recommendation &amp; investment</button><button class="linkbtn" onclick="showPage('team')">Team &amp; phase status</button></div></div></div>
 <div class="dec"><div class="decnum">4</div><div>
 <div class="dechead"><h3>Approve the price, the target cost, and the temporary launch cost variance</h3><span class="tag green">Confirmed</span></div>
 <div class="decask"><span>THE ASK</span>$2,299 MSRP · $1,246 target COGS</div>
@@ -661,22 +700,10 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 </ul>
 <div class="decev">Evidence: <button class="linkbtn" onclick="showPage('fin','fin-unit')">Unit economics &amp; COGS</button><button class="linkbtn" onclick="showPage('fin','fin-assump')">Assumptions</button></div>
 </div></div>
-
-<div class="grid pendgrid" style="margin-bottom:14px">
-<div class="pendcard"><b>Decision 5</b>Being finalized. Details to come.</div>
-<div class="pendcard"><b>Decision 6</b>Being finalized. Details to come.</div>
-<div class="pendcard"><b>Decision 7</b>Being finalized. Details to come.</div>
-</div>
-
-<div class="dec"><div class="decnum" style="background:var(--yellow);color:#3d2f00">+</div><div>
-<div class="dechead"><h3>Sales volume we are committing to</h3><span class="tag gold">To confirm</span></div>
-<div class="decask"><span>THE ASK</span>10,810 bikes over five sales years as the plan of record</div>
-<ul>
-<li>800 bikes in Sales Year 1, rising to 3,300 in Sales Year 5. Break-even is about 1,160 bikes over five years.</li>
-<li>This ask appears in the financials summary but is not yet in the numbered decisions list above. Confirm whether it becomes its own decision, or sits under decision 1 or 4.</li>
-</ul>
-<div class="decev">Evidence: <button class="linkbtn" onclick="showPage('launch')">Launch plan</button><button class="linkbtn" onclick="showPage('market')">Market analysis</button><button class="linkbtn" onclick="showPage('fin','fin-scen')">Scenarios</button></div>
-</div></div>
+<div class="dec"><div class="decnum">5</div><div><div class="dechead"><h3>Approve the sales commitment and shop-led distribution</h3><span class="tag green">Confirmed</span></div><div class="decask"><span>THE ASK</span>10,810 bikes · 60% shops / 40% website</div><ul><li>800 bikes in Sales Year 1, rising to 3,300 in Sales Year 5. Break-even is about 1,160 bikes over five years.</li><li>Partner shops give the test ride, fitting and service students ask for. Our website reaches buyers beyond the shop footprint.</li><li>The commitment needs about 12 active partner shops in Year 1 and 50 by Year 5.</li></ul><div class="decev">Evidence: <button class="linkbtn" onclick="showPage('launch')">Launch plan</button><button class="linkbtn" onclick="showPage('market')">Market analysis</button><button class="linkbtn" onclick="showPage('ksf')">Key success factors</button></div></div></div>
+<div class="dec"><div class="decnum">6</div><div><div class="dechead"><h3>Approve supplier qualification, battery traceability and quality release requirements</h3><span class="tag green">Confirmed</span></div><div class="decask"><span>THE ASK</span>25-bike pilot · zero critical defects</div><ul><li>Every battery pack carries a serial and lot number, supplier pre-ship test report and incoming inspection. We record which pack goes on which frame.</li><li>The Taiwan battery pack must pass the same tests as the current pack before it closes the COGS gap.</li><li>The 25-bike pilot build must pass 100% end-of-line testing with zero critical defects before production starts.</li></ul><div class="decev">Evidence: <button class="linkbtn" onclick="showPage('procure')">Procurement</button><button class="linkbtn" onclick="showPage('ops')">Operations</button><button class="linkbtn" onclick="showPage('eng')">Engineering</button></div></div></div>
+<div class="dec"><div class="decnum">7</div><div><div class="dechead"><h3>Approve the Phase 3 and 4 roadmap; release irreversible tooling only after design, cost and commercial gates</h3><span class="tag green">Confirmed</span></div><div class="decask"><span>THE ASK</span>SOP 05/09/27 · campus launch 08/01/27</div><ul><li>Tooling orders ($105K) go out the week after design freeze (01/25/27), after the design, cost and commercial gates have been passed.</li><li>Phase 3 runs 12/07/26 to 04/30/27 and Phase 4 runs 05/03/27 to 09/30/27, with growth waves after that.</li></ul><div class="decev">Evidence: <button class="linkbtn" onclick="showPage('roadmap')">Phase 3–4 roadmap</button><button class="linkbtn" onclick="showPage('risk')">Risk mitigation</button></div></div></div>
+<div class="dec"><div class="decnum">8</div><div><div class="dechead"><h3>Approve the final Key Success Factors as the Phase 3–4 gate criteria</h3><span class="tag green">Confirmed</span></div><div class="decask"><span>THE ASK</span>13/13 test targets · COGS ≤ $1,246 · 800 bikes in Sales Year 1 · 35–66% shop split</div><ul><li>Any KSF outside its stated variance triggers a Go/No-Go review.</li><li>The KSFs now cover the Full eBike only and add Sales Year 1 volume, the shop/website split and battery lot traceability.</li></ul><div class="decev">Evidence: <button class="linkbtn" onclick="showPage('ksf')">Key success factors</button></div></div></div>
 <div class="footnote">Decisions as listed in the Phase 2 final business case, revised 12/1/26.</div>
 </section>
 
@@ -845,12 +872,12 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 <tr><td>1</td><td>Operations (Manufacturing)</td><td class="brandcell">Kirshika Lungani</td></tr>
 <tr><td>2</td><td>Procurement</td><td class="brandcell">Nathaniel Schreibman</td></tr>
 <tr><td>3</td><td>Sales</td><td class="brandcell">Katelin Hoang</td></tr>
-<tr><td>4</td><td>Marketing &amp; Product Management</td><td class="brandcell">Joseph Melka</td></tr>
+<tr><td>4</td><td>Marketing &amp; Product Management</td><td class="brandcell">Joseph &ldquo;Joey&rdquo; Melka</td></tr>
 <tr><td>5</td><td>Engineering</td><td class="brandcell">Arthi Abhyanker</td></tr></tbody></table></div></div>
 <div class="card"><div class="cardhead"><h3>Where each role shows up</h3></div>
 <div class="insight"><strong>Engineering</strong><span class="muted">Owns the battery and unstable-when-loaded risks.</span></div>
 <div class="insight"><strong>Procurement</strong><span class="muted">Owns the circuit board shortage risk and the backup suppliers.</span></div>
-<div class="insight"><strong>Marketing &amp; Product Management</strong><span class="muted">Owns the low-customer-ratings risk and the launch message.</span></div>
+<div class="insight"><strong>Marketing &amp; Product Management</strong><span class="muted">Joey owns the low-customer-ratings risk, now a Not acceptable risk with its own plan, and the launch message.</span></div>
 <div class="insight"><strong>Operations and Sales</strong><span class="muted">Support the risks above: traceability, pilot-lot timing, and shop training.</span></div></div>
 </div>
 <div class="card" style="margin-top:16px"><div class="cardhead"><h3>Phase status</h3><span class="tag green">Phase 2 complete</span></div>
@@ -861,6 +888,162 @@ html{scrollbar-width:thin;scrollbar-color:#cfd3d9 transparent}
 </div>
 </section>
 
+<!-- ============ Recommendation & investment ============ -->
+<section class="page" id="rec">
+<div class="pagehead"><div><div class="eyebrow">Recommendation · Phase 2 final</div><h1>Recommendation &amp; investment</h1><div class="sub">Why Spaghetti Champs recommends a conditional GO into Phase 3, and how the $230,888 would be funded.</div></div><div class="actions"><button class="btn primary" onclick="showPage('decisions')">Decisions requested →</button></div></div>
+<div class="manifesto"><h2>Conditional GO · Full eBike only</h2><p>We lead with the product that has the strongest financial potential and the clearest differentiation, and we release money only as each gate is passed. The Skeleton Bike was evaluated solely as a financial alternative.</p></div>
+<div class="grid threecol" style="margin-top:16px">
+<div class="card"><div class="cardhead"><h3>Financial potential</h3></div><div class="kpi">$1.92M</div><p class="summary-note">Most-likely NPV with 800 bikes in Sales Year 1 and a payback of about 1.9 years after launch. The single-campus stress case remains positive at $434K.</p></div>
+<div class="card"><div class="cardhead"><h3>Product differentiation</h3></div><div class="kpi">3 storage needs</div><p class="summary-note">Padded laptop storage, removable insulated grocery storage and a secure cup holder, built for the everyday needs of students and young professionals.</p></div>
+<div class="card"><div class="cardhead"><h3>Scalable launch</h3></div><div class="kpi">UW–Madison first</div><p class="summary-note">Validate demand through campus demos and bike shop partners, then expand to other college towns and urban areas.</p></div>
+</div>
+<div class="grid twocol" style="margin-top:16px">
+<div class="card"><div class="cardhead"><h3>Who funds the remaining $230,888</h3><span class="tag gold">Proposed</span></div>
+<div class="ctrl"><span>View</span><div class="seg" id="segFund"></div></div>
+<div id="fundBars"></div>
+<div class="simout" id="fundOut"></div>
+<p class="footnote" style="margin-top:12px">A proposed commitment, subject to agreement. Prior spending and additional working capital are financed separately.</p></div>
+<div class="card"><div class="cardhead"><h3>Our commitment</h3></div>
+<p class="summary-note">We are students building a product we would use ourselves. Traditional e-bikes focus on transportation and overlook everyday storage. Our confidence comes from understanding our customers, believing in ArcaCycle's differentiation and being willing to put our own money behind it.</p>
+<div class="insight"><strong>President TBone</strong><span class="muted">$115,444 (50%)</span></div>
+<div class="insight"><strong>Each of five team members</strong><span class="muted">$23,088.80 (10% each, 50% together)</span></div>
+<div class="insight"><strong>Accountability</strong><span class="muted">Continued funding depends on our success factors and approval gates.</span></div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Final recommendation</h3></div>
+<p class="summary-note">Move ArcaCycle into Phase 3, supported by our findings on customer demand, competitive positioning and financial feasibility. Approve $230,888 for Phases 3 and 4, with continued funding contingent on cost, product performance and market validation targets. By starting at UW–Madison and growing through shop partnerships, we validate demand before committing to broader growth.</p>
+<div class="decev">Go to: <button class="linkbtn" onclick="showPage('decisions')">Decisions</button><button class="linkbtn" onclick="showPage('fin','fin-invest')">Investment detail</button><button class="linkbtn" onclick="showPage('inflation')">Motor inflation scenario</button><button class="linkbtn" onclick="showPage('ksf')">Key success factors</button></div></div>
+</section>
+
+<!-- ============ Scenario: motor inflation ============ -->
+<section class="page" id="inflation">
+<div class="pagehead"><div><div class="eyebrow">Scenario · Procurement update</div><h1>Scenario: electric motor inflation</h1><div class="sub">Industry forecasts a 15% rise in electric motor prices before launch. Procurement estimates it could add up to $25 to COGS per bike. Here is what that does to margin and NPV, and how we bridge the gap.</div></div><div class="actions"><button class="btn primary" onclick="showPage('procure')">Procurement plan →</button></div></div>
+<div class="callout" style="margin-bottom:16px"><b>Our answer:</b> margin is strong enough to absorb the increase, and procurement will take an aggressive approach to cost savings to bridge the gap. Impacts below are estimates: the added cost per bike × bikes sold × the 11.8% discount factor.</div>
+<div class="grid twocol">
+<div class="card"><div class="cardhead"><h3>Test the scenario</h3></div>
+<div class="ctrl"><span>Configuration</span><div class="seg" id="segInfCfg"></div></div>
+<div class="slider" style="margin:14px 0 4px"><span class="tiny" style="min-width:150px">Motor cost increase</span><input type="range" id="infInc" min="0" max="25" step="1" value="25"><b id="infIncV">$25</b></div>
+<div class="slider" style="margin:4px 0 4px"><span class="tiny" style="min-width:150px">Savings from procurement</span><input type="range" id="infSav" min="0" max="25" step="1" value="0"><b id="infSavV">$0</b></div>
+<div class="checks"><label><input type="checkbox" id="infTw" checked> Include the Taiwan battery pack switch (saves $46.50 per bike; it also leaves $34 of headroom under the $1,246 limit)</label></div>
+<div class="simout" id="infOut"></div></div>
+<div class="card"><div class="cardhead"><h3>What happens to COGS</h3><span class="tag" id="infCogsTag"></span></div><div id="infCogs"></div><p class="footnote" id="infCogsNote"></p></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Estimated NPV impact, Full eBike</h3><span class="tag gold">Estimate</span></div><div class="ctrl"><span>Show</span><div class="seg" id="segInfNpv"></div></div><div id="infNpv"></div>
+<p class="footnote">Stated NPVs: worst $434K, base $1.92M, best $6.91M. Impact = net cost increase × bikes in five sales years × about 0.54, the average discount factor across sales years 3–7 at 11.8%. Skeleton Bike NPV by case is not stated, so the Skeleton is shown on margin only.</p></div>
+<div class="grid twocol" style="margin-top:16px">
+<div class="card"><div class="cardhead"><h3>Mitigation strategy</h3></div>
+<div class="flow"><div class="flowstep"><b>1</b><span>Target the high-cost components: battery and charger, aluminum frame and others</span></div><div class="flowstep"><b>2</b><span>Use negotiating leverage: compare supplier pricing with the market and with alternative suppliers</span></div><div class="flowstep"><b>3</b><span>Identify alternative suppliers that offer lower rates</span></div><div class="flowstep"><b>4</b><span>Bridge the gap, and track it against the $1,246 Gate 3 limit</span></div></div></div>
+<div class="card"><div class="cardhead"><h3>Why we are comfortable</h3></div>
+<div class="insight"><strong>Margin cushion</strong><span class="muted">The Full eBike earns a 31.3% gross margin and $422 contribution per bike.</span></div>
+<div class="insight"><strong>A cost-reduction track record</strong><span class="muted">The team has historically done well with cost reductions.</span></div>
+<div class="insight"><strong>Planned offset</strong><span class="muted">The Taiwan battery pack alone saves $46.50 per bike.</span></div>
+<div class="insight"><strong>A hard gate</strong><span class="muted">No production orders are placed until COGS is at or below $1,246.</span></div></div>
+</div>
+</section>
+
+<!-- ============ Procurement ============ -->
+<section class="page" id="procure">
+<div class="pagehead"><div><div class="eyebrow">Procurement · Phase 2 final</div><h1>Procurement summary</h1><div class="sub">Where each part comes from, how we close the cost gap, and how we protect supply. Owner: Nate Schreibman.</div></div><div class="actions"><button class="btn primary" onclick="showPage('inflation')">Inflation scenario →</button></div></div>
+<div class="grid kpis">
+<div class="card"><div class="kpi-label">Bottom-up COGS</div><div class="kpi">$1,258</div><div class="kpi-note">Target $1,246 · $12 to close</div></div>
+<div class="card"><div class="kpi-label">With Taiwan battery pack</div><div class="kpi">$1,212</div><div class="kpi-note">$46.50 saved · $34 under target</div></div>
+<div class="card"><div class="kpi-label">Production tooling</div><div class="kpi">$105K</div><div class="kpi-note">Frame fixtures $45K · bay mold $60K</div></div>
+<div class="card"><div class="kpi-label">Safety stock</div><div class="kpi">15%</div><div class="kpi-note">Pilot-lot electronics ordered early</div></div>
+</div>
+<div class="ctrl" style="margin:16px 0 10px"><span>View</span><div class="seg" id="segProc"></div></div>
+<div id="procBody"></div>
+</section>
+
+<!-- ============ Operations ============ -->
+<section class="page" id="ops">
+<div class="pagehead"><div><div class="eyebrow">Operations · Phase 2 final</div><h1>Operations summary</h1><div class="sub">We use the existing TBone line and supplier-standard parts to limit capital. Only the frame and laptop bay need production tooling. The 25-bike pilot validates assembly time, labor, quality and cost before SOP. Owner: Kirshika Lungani.</div></div><div class="actions"><button class="btn primary" onclick="showPage('roadmap')">Phase 3–4 roadmap →</button></div></div>
+<div class="grid kpis">
+<div class="card"><div class="kpi-label">Pilot build</div><div class="kpi">25 bikes</div><div class="kpi-note">Apr 12–30, 2027</div></div>
+<div class="card"><div class="kpi-label">Start of production</div><div class="kpi">May 9, 2027</div><div class="kpi-note">First lot approved</div></div>
+<div class="card"><div class="kpi-label">Direct labor, five years</div><div class="kpi">19,999 hrs</div><div class="kpi-note">1 assembler in Year 1, 4 by Year 5</div></div>
+<div class="card"><div class="kpi-label">Fixed overhead added</div><div class="kpi">None</div><div class="kpi-note">Existing line and staff</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Ramp-up and production readiness</h3></div><div id="opsStages"></div></div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Five-year production ramp</h3></div>
+<div class="ctrl"><span>Measure</span><div class="seg" id="segRamp"></div></div>
+<div id="rampBars"></div>
+<div class="tablewrap" style="margin-top:12px"><table style="min-width:620px"><thead><tr><th>Sales year</th><th>Annual units</th><th>Monthly</th><th>Daily</th><th>Direct labor hours</th><th>Assembly FTEs</th></tr></thead><tbody id="rampRows"></tbody></table></div>
+<p class="footnote">We increase production in line with real demand rather than committing to full capacity at launch, and adjust for seasonal demand ahead of fall move-in.</p></div>
+</section>
+
+<!-- ============ Engineering ============ -->
+<section class="page" id="eng">
+<div class="pagehead"><div><div class="eyebrow">Engineering · Phase 2 final</div><h1>Engineering summary</h1><div class="sub">Three prototype rounds and 42 student tester sessions. Mk3 met all 13 test targets and is our design-freeze candidate. Weather sealing and latch security passed but stay on a watch list for Phase 3. Owner: Arthi Abhyanker.</div></div><div class="actions"><button class="btn" onclick="showPage('proto')">Full prototype testing</button><button class="btn primary" onclick="showPage('ksf')">Key success factors →</button></div></div>
+<div class="grid kpis">
+<div class="card"><div class="kpi-label">Test targets met (Mk3)</div><div class="kpi">13 of 13</div><div class="kpi-note">2 watch items for Phase 3</div></div>
+<div class="card"><div class="kpi-label">Prototype rounds</div><div class="kpi">3</div><div class="kpi-note">Mk1, Mk2, Mk3</div></div>
+<div class="card"><div class="kpi-label">Tester sessions</div><div class="kpi">42</div><div class="kpi-note">Students</div></div>
+<div class="card"><div class="kpi-label">Tooling spent before proof</div><div class="kpi">$0</div><div class="kpi-note">Re-test on production-intent parts first</div></div>
+</div>
+<div class="ctrl" style="margin:16px 0 10px"><span>View</span><div class="seg" id="segEng"></div></div>
+<div id="engBody"></div>
+</section>
+
+<!-- ============ KSF ============ -->
+<section class="page" id="ksf">
+<div class="pagehead"><div><div class="eyebrow">Key success factors · Phase 2 final</div><h1>Key success factors</h1><div class="sub">The pass/fail criteria for our Phase 3 gates, covering the Full eBike only. Decision 8 asks TBone to approve them. Any KSF outside its variance triggers a Go/No-Go review.</div></div><div class="actions"><button class="btn primary" onclick="showPage('decisions')">Decisions requested →</button></div></div>
+<div class="grid threecol">
+<div class="card"><div class="cardhead"><h3>Core team</h3></div><p class="summary-note">Nate Schreibman, Joey Melka, Katelin Hoang, Arthi Abhyanker, Kirshika Lungani.</p></div>
+<div class="card"><div class="cardhead"><h3>Objective</h3></div><p class="summary-note">Prove the Mk3 design on production-intent parts, tool only the two unique parts, and launch through UW–Madison partner shops by fall 2027 move-in.</p></div>
+<div class="card"><div class="cardhead"><h3>Key assumption</h3></div><p class="summary-note">Students value structured storage. Shops partner at a 30% margin plus a $75 setup fee per online order. Selling is run by existing staff.</p></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Milestone variances</h3></div><div class="tablewrap"><table style="min-width:520px"><thead><tr><th>Event</th><th>Goal</th><th>Variance</th></tr></thead><tbody>
+<tr><td class="brandcell">Design freeze</td><td>01/25/27</td><td>−2 weeks / +2 weeks</td></tr>
+<tr><td class="brandcell">Phase 3 exit review</td><td>04/30/27</td><td>−1 week / +1 week</td></tr>
+<tr><td class="brandcell">Start of production</td><td>05/09/27</td><td>−5 weeks / +2 weeks</td></tr>
+<tr><td class="brandcell">Campus launch</td><td>08/01/27</td><td>−0 weeks / +3 weeks (move-in)</td></tr></tbody></table></div></div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Success factors and variances</h3></div>
+<div class="ctrl"><span>Category</span><div class="seg" id="segKsf"></div></div><div class="tablewrap"><table style="min-width:640px"><thead><tr><th>Factor</th><th>Goal (Full eBike)</th><th>Variance</th></tr></thead><tbody id="ksfRows"></tbody></table></div></div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Why the shop / website split is a KSF</h3><span class="tag gold">Interactive</span></div>
+<p class="summary-note">A shop sale brings TBone $1,609 and a website sale $2,119, so the mix drives margin. Above a 66% shop share, gross margin falls below TBone's 30% guideline. If our 30/60/90-day reviews show the split outside 35–66% shops, we call a Go/No-Go meeting before adding shops or towns.</p>
+<div class="slider" style="margin:14px 0"><span class="tiny" style="min-width:120px">Shop share</span><input type="range" id="ksfSplit" min="0" max="100" step="1" value="60" style="width:min(420px,60%)"><b id="ksfSplitV">60%</b></div>
+<div class="zone" id="ksfZone"><i></i></div><div class="tiny" style="display:flex;justify-content:space-between;margin-top:6px"><span>0% shops</span><span>35%</span><span>66%</span><span>100% shops</span></div>
+<div class="simout" id="ksfOut"></div>
+<p class="footnote">Gross margin uses $1,246 target COGS and revenue to TBone of $1,609 (shop) and $2,119 (website). Even at 100% shops, the bike still contributes about $318 after COGS and selling costs, as stated in the KSF document.</p></div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>What changed from Phase 2</h3></div>
+<p class="summary-note">The KSFs now cover the Full eBike only. Financial targets match the final financials: $1,246 target COGS with the approved launch variance, 31.3% gross margin, 1.9-year payback and $230,888 remaining investment. We added three KSFs: Sales Year 1 volume (800 bikes), the shop/website split and battery lot traceability. The pilot build now requires zero critical defects, and campus launch matches the 08/01/27 decision date.</p></div>
+</section>
+
+<!-- ============ Roadmap ============ -->
+<section class="page" id="roadmap">
+<div class="pagehead"><div><div class="eyebrow">Implementation · Phase 2 final</div><h1>Phase 3 &amp; 4 roadmap</h1><div class="sub">Phase 3 proves the Mk3 design on production-intent parts, tools the two unique parts, readies suppliers and the line, and signs the first Madison shops. Phase 4 starts production on 05/09/27 and launches on campus at fall 2027 move-in.</div></div><div class="actions"><button class="btn primary" onclick="showPage('decisions')">Decisions requested →</button></div></div>
+<div class="grid kpis">
+<div class="card"><div class="kpi-label">Design freeze</div><div class="kpi">01/25/27</div><div class="kpi-note">−2 / +2 weeks</div></div>
+<div class="card"><div class="kpi-label">Phase 3 exit review</div><div class="kpi">04/30/27</div><div class="kpi-note">Approval to start production</div></div>
+<div class="card"><div class="kpi-label">Start of production</div><div class="kpi">05/09/27</div><div class="kpi-note">−5 / +2 weeks</div></div>
+<div class="card"><div class="kpi-label">Campus launch</div><div class="kpi">08/01/27</div><div class="kpi-note">Move-in week activation</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Timeline</h3><div class="legend"><span><i style="background:var(--red)"></i>Phase 3</span><span><i style="background:#20242b"></i>Phase 4</span><span><i style="background:var(--yellow)"></i>Milestone</span></div></div>
+<div class="ctrl"><span>Show</span><div class="seg" id="segRoad"></div></div>
+<div class="gantt" id="gantt"></div></div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>Workstream detail</h3><span class="tiny" id="roadHint">Click a row in the timeline</span></div><div id="roadDetail"></div></div>
+</section>
+
+<!-- ============ Ratings & reviews plan ============ -->
+<section class="page" id="ratings">
+<div class="pagehead"><div><div class="eyebrow">Marketing &amp; Product Management · Owner: Joey Melka</div><h1>Ratings &amp; reviews plan</h1><div class="sub">Low customer ratings is a Not acceptable risk. Reviews decide whether shops stock ArcaCycle and whether students buy it. This is how we prevent weak ratings, spot them within days, and fix the cause.</div></div><div class="actions"><button class="btn" onclick="showPage('risk')">Back to risk mitigation</button><button class="btn primary" onclick="showPage('roadmap')">Phase 3–4 roadmap →</button></div></div>
+<div class="manifesto"><h2>Every review gets read, answered and traced to a fix</h2><p>The plan runs in five steps: prevent, detect, respond, fix, prove. Joey owns it, and Engineering, Sales and Operations each own the part that sits in their area.</p></div>
+<div class="grid kpis" style="margin-top:16px">
+<div class="card"><div class="kpi-label">Risk score</div><div class="kpi">9</div><div class="kpi-note">Likelihood 3 × impact 3</div></div>
+<div class="card"><div class="kpi-label">Tolerance</div><div class="kpi" style="color:var(--red)">Not acceptable</div><div class="kpi-note">Upgraded from Acceptable</div></div>
+<div class="card"><div class="kpi-label">Reply to every low review</div><div class="kpi">48 hrs</div><div class="kpi-note">3 stars or fewer</div></div>
+<div class="card"><div class="kpi-label">Rating review cadence</div><div class="kpi">Weekly</div><div class="kpi-note">First semester, plus 30/60/90-day reviews</div></div>
+</div>
+<div class="card" style="margin-top:16px"><div class="cardhead"><h3>The five-step loop</h3></div>
+<div class="loop">
+<div><small>1 · PREVENT</small><b>Fix it before launch</b><p>Close the top complaints from Phase 2 student demos. Advertise only the range and features we have tested. Re-test on production parts in Gate 2.</p></div>
+<div><small>2 · DETECT</small><b>See it in days</b><p>Pull ratings from the website, Amazon, shop feedback, the demo fleet and warranty claims into one weekly review.</p></div>
+<div><small>3 · RESPOND</small><b>Reply fast</b><p>Public, personal reply to every review of 3 stars or fewer within 48 hours. Offer a fix, not an excuse.</p></div>
+<div><small>4 · FIX</small><b>Trace to a cause</b><p>Tag every complaint, assign an owner and close it. Repeat issues go to Engineering or Operations for a design or process fix.</p></div>
+<div><small>5 · PROVE</small><b>Close the loop</b><p>Tell reviewers what changed. Report status to TBone at the 30/60/90-day reviews.</p></div>
+</div></div>
+<div class="ctrl" style="margin:16px 0 10px"><span>Section</span><div class="seg" id="segRat"></div></div>
+<div id="ratBody"></div>
+</section>
 <footer class="footnote" style="margin-top:28px;border-top:1px solid var(--line);padding-top:14px">ArcaCycle · Team Spaghetti Champs · Internal project dashboard · Research and competitor data should be validated before external use.</footer>
 </main></div></div>
 <script>
@@ -1025,6 +1208,7 @@ function seg(id,opts,initial,cb){
   draw();cb(cur);return el;
 }
 const bar=(w,color,extra='')=>`<div class="track" style="position:relative;overflow:visible;${extra}"><div class="fill" style="width:${Math.max(0,Math.min(100,w))}%;background:${color}"></div></div>`;
+window.seg=seg;window.bar=bar;
 
 /* ---------- Unit economics & COGS ---------- */
 const lines=[
@@ -1155,7 +1339,7 @@ const risks=[
  {id:'battery',n:'Battery fire or recall',L:2,I:5,impact:'Shipments halt while a new pack is certified; replacing 800 packs costs ~$124K ($155 each) before liability.',tol:'Not acceptable',tolC:'red',why:'Least likely, but most severe: rider injury, uncapped liability, company damage.',plan:'Require UL 2849 certification and cell traceability, abuse-test packs, pre-qualify the Taiwan backup supplier, and check CPSC recalls monthly.',status:'In progress (Phase 3)',st:'prog',owner:'Engineering',support:'Procurement: backup supplier. Operations: traceability and safe storage.'},
  {id:'unstable',n:'Unstable when loaded',L:3,I:4,impact:'Crash and injury claims, returns, and weak reviews. A late fix could mean reworking tooled parts (frame $45K, rack and storage $60K).',tol:'Conditional',tolC:'gold',why:'Safe only if load tests pass. Tooling is held until then.',plan:'Test load cases in Phase 2 against KSF criteria, lower and balance the load, stiffen the frame if needed, and hold tooling until it passes.',status:'Completed (Phase 2)',st:'done',owner:'Engineering',support:'Operations: prototype builds. Marketing & PM: tester feedback.'},
  {id:'circuit',n:'Industry-wide circuit board shortage',L:2,I:4,impact:'Production start slips and bikes could miss fall move-in sales (late August). A 10% price rise on the motor, controller, and display also cuts early profit per bike by ~18%.',tol:'Conditional',tolC:'gold',why:'Safe only with written lead times, safety stock and a backup supplier.',plan:'Secure allocation and written lead times with Bafang, order pilot-lot electronics early, hold 15% safety stock, and qualify Changzhou Found as a backup.',status:'In progress (Phase 3)',st:'prog',owner:'Procurement',support:'Operations: pilot-lot timing.'},
- {id:'ratings',n:'Low customer ratings',L:3,I:3,impact:'Weak reviews slow sales on Amazon and in shops, and shops may stop stocking the bike.',tol:'Acceptable',tolC:'green',why:'We can answer complaints and fix the causes.',plan:"Fix the top complaints found in Phase 2 student demos before launch, advertise only the range and features we've tested, train shops to fix issues quickly, and track ratings weekly in the first semester with a reply and fix for every low review.",status:'In progress (Phase 4)',st:'prog',owner:'Marketing',support:'Sales: shop training and review replies.'}];
+ {id:'ratings',n:'Low customer ratings',L:3,I:3,impact:'Weak reviews slow sales on Amazon and in shops, and shops may stop stocking the bike.',tol:'Not acceptable',tolC:'red',why:'Reviews decide whether shops stock the bike and whether students buy it. We will not accept weak ratings, so this risk has its own plan with thresholds, owners and response times.',plan:"Fix the top complaints found in Phase 2 student demos before launch, advertise only the range and features we've tested, train shops to fix issues quickly, and track ratings weekly in the first semester with a reply and fix for every low review.",status:'In progress (Phase 4)',st:'prog',owner:'Marketing & PM (Joey)',support:'Sales: shop training and review replies. Engineering: root-cause fixes.'}];
 let rSel='unstable',rFilter='all';
 function riskOn(r){return rFilter==='all'||r.st===rFilter}
 function renderRisk(){
@@ -1171,11 +1355,182 @@ function renderRisk(){
   document.getElementById('heat').innerHTML=h;
   document.getElementById('riskList').innerHTML=risks.map((r,i)=>`<div class="riskrow ${r.id===rSel?'sel':''} ${riskOn(r)?'':'faded'}" data-risk="${r.id}"><div class="rn">${i+1}</div><div><b>${r.n}</b><div class="tiny">${r.status} · Owner: ${r.owner}</div></div><div class="score">${r.L*r.I}</div></div>`).join('');
   const r=risks.find(x=>x.id===rSel);
-  document.getElementById('riskDetail').innerHTML=`<div class="cardhead"><h3>${risks.indexOf(r)+1}. ${r.n}</h3><span class="tag dark">Score ${r.L*r.I} · likelihood ${r.L} × impact ${r.I}</span></div><div class="grid threecol"><div><span class="lbl" style="margin-top:0">Impact potential</span><p class="summary-note" style="margin:0">${r.impact}</p><span class="lbl">TBone tolerance</span><p class="summary-note" style="margin:0"><span class="tag ${r.tolC}">${r.tol}</span> ${r.why}</p></div><div><span class="lbl" style="margin-top:0">Execution plan</span><p class="summary-note" style="margin:0">${r.plan}</p></div><div><span class="lbl" style="margin-top:0">Status</span><p class="summary-note" style="margin:0"><span class="tag ${r.st==='done'?'green':'gold'}">${r.status}</span></p><span class="lbl">Owner</span><p class="summary-note" style="margin:0"><b>${r.owner}</b></p><span class="lbl">Support</span><p class="summary-note" style="margin:0">${r.support}</p></div></div>`;
+  document.getElementById('riskDetail').innerHTML=`<div class="cardhead"><h3>${risks.indexOf(r)+1}. ${r.n}</h3><span class="tag dark">Score ${r.L*r.I} · likelihood ${r.L} × impact ${r.I}</span></div><div class="grid threecol"><div><span class="lbl" style="margin-top:0">Impact potential</span><p class="summary-note" style="margin:0">${r.impact}</p><span class="lbl">TBone tolerance</span><p class="summary-note" style="margin:0"><span class="tag ${r.tolC}">${r.tol}</span> ${r.why}</p></div><div><span class="lbl" style="margin-top:0">Execution plan</span><p class="summary-note" style="margin:0">${r.plan}</p>${r.id==='ratings'?'<button class="btn primary" style="margin-top:12px" onclick="showPage(\'ratings\')">Open the full ratings &amp; reviews plan →</button>':''}</div><div><span class="lbl" style="margin-top:0">Status</span><p class="summary-note" style="margin:0"><span class="tag ${r.st==='done'?'green':'gold'}">${r.status}</span></p><span class="lbl">Owner</span><p class="summary-note" style="margin:0"><b>${r.owner}</b></p><span class="lbl">Support</span><p class="summary-note" style="margin:0">${r.support}</p></div></div>`;
 }
 document.getElementById('risk').addEventListener('click',e=>{const t=e.target.closest('[data-risk]');if(t){rSel=t.dataset.risk;renderRisk()}});
 seg('segRisk',[{v:'all',l:'All risks'},{v:'prog',l:'In progress'},{v:'done',l:'Completed'}],'all',v=>{rFilter=v;const cur=risks.find(x=>x.id===rSel);if(!riskOn(cur)){const f=risks.find(riskOn);if(f)rSel=f.id}renderRisk()});
 document.getElementById('tolRows').innerHTML=risks.map(r=>`<tr><td class="brandcell">${r.n}</td><td><span class="tag ${r.tolC}">${r.tol}</span></td><td>${r.why}</td></tr>`).join('');
+})();
+/* ===== Revised Phase 2 tabs: rec, inflation, procure, ops, eng, ksf, roadmap, ratings ===== */
+(function(){
+const $=id=>document.getElementById(id);
+const usd=n=>'$'+Math.round(n).toLocaleString();
+const K=n=>Math.abs(n)>=1000?'$'+(n/1000).toFixed(2)+'M':'$'+Math.round(n)+'K';
+const tbl=(head,rows,min=560)=>`<div class="tablewrap"><table style="min-width:${min}px"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i===0?`<td class="brandcell">${c}</td>`:`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+/* ---- Recommendation: funding ---- */
+const TOT=230888;
+let fundV='split';
+function renderFund(){
+  const rows=fundV==='split'?[['President TBone',TOT*.5,'#c8102e'],['Five team members (10% each)',TOT*.5,'#f4c542']]:[['President TBone',TOT*.5,'#c8102e'],['Joey Melka',TOT*.1,'#f4c542'],['Nate Schreibman',TOT*.1,'#f4c542'],['Katelin Hoang',TOT*.1,'#f4c542'],['Arthi Abhyanker',TOT*.1,'#f4c542'],['Kirshika Lungani',TOT*.1,'#f4c542']];
+  $('fundBars').innerHTML=rows.map(r=>`<div class="bigrow" style="grid-template-columns:170px 1fr 84px"><div>${r[0]}</div>${bar(r[1]/TOT*100,r[2])}<div class="barval">${usd(r[1])}</div></div>`).join('');
+  $('fundOut').innerHTML=`<div><span>Total remaining</span><strong>$230,888</strong></div><div><span>TBone (50%)</span><strong>$115,444</strong></div><div><span>Each member (10%)</span><strong>$23,088.80</strong></div>`;
+}
+seg('segFund',[{v:'split',l:'TBone vs team'},{v:'each',l:'By person'}],'split',v=>{fundV=v;renderFund()});
+
+/* ---- Inflation ---- */
+const DF=[1,2,3,4,5,6,7].map(t=>1/Math.pow(1.118,t));
+const baseUnits=[800,1500,2290,2920,3300];
+const shape=baseUnits.reduce((s,u,i)=>s+u*DF[i+2],0)/10810; // ≈0.541
+let infCfg='fu',infCase='base';
+const CASES={worst:{l:'Worst',bikes:3350,npv:434},base:{l:'Base',bikes:10810,npv:1920},best:{l:'Best',bikes:36000,npv:6910}};
+function renderInf(){
+  const inc=+$('infInc').value,sav=+$('infSav').value,tw=$('infTw').checked;
+  $('infIncV').textContent='$'+inc;$('infSavV').textContent='$'+sav;
+  const net=Math.max(0,inc-sav-(tw?46.5:0)); // net added cost per bike vs plan (never below plan here)
+  const gapBase=1258-1246; // $12 over target
+  const full=infCfg==='fu';
+  const rev=full?1813:1419, tgt=full?1246:1111, bu=full?1258:1115;
+  const cogsNo=bu+inc, cogsMit=bu+inc-sav-(tw&&full?46.5:0);
+  const gmNo=(rev-cogsNo)/rev*100, gm=(rev-cogsMit)/rev*100;
+  const cap=full?1246:1111;
+  $('infCogs').innerHTML=`<div class="bigrow" style="grid-template-columns:140px 1fr 70px"><div>Bottom-up today</div>${bar(bu/1400*100,'#20242b')}<div class="barval">${usd(bu)}</div></div>
+  <div class="bigrow" style="grid-template-columns:140px 1fr 70px"><div>With inflation</div>${bar(cogsNo/1400*100,'#c8102e')}<div class="barval">${usd(cogsNo)}</div></div>
+  <div class="bigrow" style="grid-template-columns:140px 1fr 70px"><div>After mitigation</div>${bar(cogsMit/1400*100,'#16845b')}<div class="barval">${usd(cogsMit)}</div></div>
+  <div class="bigrow" style="grid-template-columns:140px 1fr 70px"><div>Gate 3 limit</div>${bar(cap/1400*100,'#f4c542')}<div class="barval">${usd(cap)}</div></div>`;
+  const over=cogsMit-cap;
+  $('infCogsTag').className='tag '+(over<=0?'green':'amber');$('infCogsTag').textContent=over<=0?`${usd(-over)} under Gate 3`:`${usd(over)} over Gate 3`;
+  $('infCogsNote').textContent=full?'Full eBike: bottom-up $1,258 vs. $1,246 target. The Taiwan battery pack is already planned to close the $12 gap.':'Skeleton Bike: bottom-up $1,115 vs. $1,111 target. The Taiwan pack saving is not applied to the Skeleton here.';
+  const gmNote=full?'(guideline 30%)':'(Skeleton)';
+  $('infOut').innerHTML=`<div><span>Margin, inflation, no offset</span><strong>${gmNo.toFixed(1)}%</strong></div><div><span>Margin after mitigation</span><strong>${gm.toFixed(1)}%</strong></div><div><span>${full?'Full eBike':'Skeleton'} at target COGS</span><strong>${(full?31.3:21.7).toFixed(1)}%</strong></div>`;
+  renderInfNpv();
+}
+function renderInfNpv(){
+  const inc=+$('infInc').value,sav=+$('infSav').value,tw=$('infTw').checked;
+  const net=inc-sav-(tw?34:0);
+  const unmit=inc, mit=Math.max(0,net);
+  const keys=['worst','base','best'];
+  const sel=infCase;
+  $('infNpv').innerHTML=keys.map(k=>{const c=CASES[k];const d0=c.bikes*shape*unmit/1000,d1=c.bikes*shape*mit/1000;
+   const n0=c.npv-d0,n1=c.npv-d1;
+   return `<div class="bigrow ${sel==='all'||sel===k?'':'dim'}" style="grid-template-columns:70px 1fr 250px;align-items:center"><div><b>${c.l}</b><div class="tiny">${c.bikes.toLocaleString()} bikes</div></div><div style="display:grid;gap:5px">${bar(c.npv/7000*100,'#d5d9df')}${bar(n0/7000*100,'#c8102e')}${bar(n1/7000*100,'#16845b')}</div><div class="tiny" style="line-height:1.55">Stated <b>${K(c.npv)}</b><br>With inflation <b>${K(n0)}</b> (−${K(d0)})<br>After mitigation <b>${K(n1)}</b> (−${K(d1)})</div></div>`}).join('')+'<div class="legend" style="margin-top:6px"><span><i style="background:#d5d9df"></i>Stated NPV</span><span><i style="background:#c8102e"></i>With inflation</span><span><i style="background:#16845b"></i>After mitigation</span></div>';
+}
+['infInc','infSav'].forEach(i=>$(i).addEventListener('input',renderInf));$('infTw').addEventListener('change',renderInf);
+seg('segInfNpv',[{v:'all',l:'All cases'},{v:'worst',l:'Worst'},{v:'base',l:'Base'},{v:'best',l:'Best'}],'all',v=>{infCase=v;if($('infNpv'))renderInfNpv()});
+seg('segInfCfg',[{v:'fu',l:'Full eBike'},{v:'sk',l:'Skeleton Bike'}],'fu',v=>{infCfg=v;renderInf()});
+renderInf();
+
+/* ---- Procurement ---- */
+const comps=[['Frame, 6061 aluminum step-through','$95','Taiwan OEM','$45K fixtures'],['Front laptop bay, shell & lid','$24','Midwest molder (TBD)','$60K mold'],['Mid-drive motor & display','$188','Bafang, China','None (catalog)'],['Battery, 374 Wh, UL 2271','$155','Phylion, China (Taiwan pack qualifying)','None (catalog)'],['Grocery crate, liner & rack','$46','Taiwan / Vietnam','None (catalog)'],['Cup holder & backpack hook','$12','Taiwan','None (catalog)']];
+const PV={
+ src:()=>`<div class="card"><div class="cardhead"><h3>Where each key part comes from</h3></div>${tbl(['Component','Cost / bike','Source','Capital'],comps)}<p class="footnote">Only the frame and laptop bay need production tooling ($105K). Seven other tools from the Phase 2 draft ($157K) were cut by buying supplier-standard parts.</p></div>`,
+ cost:()=>`<div class="grid twocol"><div class="card"><div class="cardhead"><h3>Closing the $12 COGS gap</h3></div><div class="bigrow" style="grid-template-columns:130px 1fr 60px"><div>Bottom-up</div>${bar(1258/1300*100,'#c8102e')}<div class="barval">$1,258</div></div><div class="bigrow" style="grid-template-columns:130px 1fr 60px"><div>Taiwan pack</div>${bar(1212/1300*100,'#16845b')}<div class="barval">$1,212</div></div><div class="bigrow" style="grid-template-columns:130px 1fr 60px"><div>Gate 3 target</div>${bar(1246/1300*100,'#f4c542')}<div class="barval">$1,246</div></div><p class="summary-note">Buying the battery pack from Taiwan means 10% duty instead of 40%. That saves $46.50 per bike and leaves $34 of headroom. The pack must pass the same capacity, cell balance, BMS and abuse tests first (Jan–Mar 2027).</p></div>
+ <div class="card"><div class="cardhead"><h3>Cost lines Procurement influences</h3></div>${tbl(['Line','Skeleton','Full'],[['Materials (BOM)','$782','$892'],['Inbound freight (6%)','$47','$54'],['Import duties','$196','$206'],['Bottom-up COGS','$1,115','$1,258']],360)}<div class="decev" style="margin-top:10px"><button class="linkbtn" onclick="showPage('inflation')">Motor inflation scenario</button><button class="linkbtn" onclick="showPage('fin','fin-unit')">Full unit economics</button></div></div></div>`,
+ supply:()=>`<div class="grid twocol"><div class="card"><div class="cardhead"><h3>Circuit board shortage plan</h3><span class="tag gold">In progress (Phase 3)</span></div><div class="flow"><div class="flowstep"><b>1</b><span>Secure allocation and written lead times with Bafang</span></div><div class="flowstep"><b>2</b><span>Order pilot-lot electronics early</span></div><div class="flowstep"><b>3</b><span>Hold 15% safety stock</span></div><div class="flowstep"><b>4</b><span>Qualify Changzhou Found as a backup supplier</span></div></div></div>
+ <div class="card"><div class="cardhead"><h3>Supplier readiness (12/07/26 – 04/30/27)</h3></div><div class="insight"><strong>Select suppliers with backups</strong><span class="muted">For motor and battery.</span></div><div class="insight"><strong>Sign supply agreements</strong><span class="muted">Parts on hand for the pilot build.</span></div><div class="insight"><strong>Production POs by 03/15/27</strong><span class="muted">Covers ocean freight.</span></div><div class="insight"><strong>Incoming inspection</strong><span class="muted">Sample-test every battery lot; failed lots go back.</span></div></div></div>`
+};
+let procV='src';
+seg('segProc',[{v:'src',l:'Sourcing'},{v:'cost',l:'Cost levers'},{v:'supply',l:'Supply protection'}],'src',v=>{procV=v;$('procBody').innerHTML=PV[v]()});
+
+/* ---- Operations ---- */
+const stages=[['Manufacturing preparation','Feb–Apr 2027','Install tooling and equipment, set the assembly layout, write work instructions and train personnel.','Production line ready'],['Pilot build','Apr 12–30, 2027','Build 25 Full eBikes, run time studies, validate assembly costs and quality testing.','All 25 bikes pass final inspection'],['Start of production (SOP)','May 9, 2027','Start the first production lot and monitor yield, labor efficiency and COGS.','First production lot approved'],['Initial distribution','May–Jun 2027','Build opening inventory, distribute demo bikes, stock partner shops and support online orders.','Shops stocked and trained'],['Campus launch','Jul–Sep 2027','Increase production ahead of fall move-in, monitor demand and replenish.','Launch inventory meets demand'],['Production expansion','Sales Years 2–5','Grow capacity with demand and partner shop expansion.','Volume, cost and quality targets met']];
+$('opsStages').innerHTML=tbl(['Stage','Timing','Key activities','Completion criteria'],stages,700);
+const ramp=[['Year 1',800,67,3.2,1480,1],['Year 2',1500,125,6.0,2775,2],['Year 3',2290,191,9.2,4237,3],['Year 4',2920,243,11.7,5402,4],['Year 5',3300,275,13.2,6105,4]];
+$('rampRows').innerHTML=ramp.map(r=>`<tr><td class="brandcell">${r[0]}</td><td>${r[1].toLocaleString()}</td><td>${r[2]}</td><td>${r[3].toFixed(1)}</td><td>${r[4].toLocaleString()}</td><td>${r[5]}</td></tr>`).join('')+'<tr class="arca-row"><td class="brandcell">Total</td><td><b>10,810</b></td><td>—</td><td>—</td><td><b>19,999</b></td><td>—</td></tr>';
+const RM={units:{i:1,max:3300,fmt:v=>v.toLocaleString(),c:'#c8102e'},hrs:{i:4,max:6105,fmt:v=>v.toLocaleString()+' hrs',c:'#20242b'},fte:{i:5,max:4,fmt:v=>v+' FTE',c:'#16845b'}};
+seg('segRamp',[{v:'units',l:'Annual units'},{v:'hrs',l:'Direct labor hours'},{v:'fte',l:'Assembly FTEs'}],'units',v=>{const m=RM[v];$('rampBars').innerHTML=ramp.map(r=>`<div class="bigrow" style="grid-template-columns:60px 1fr 90px"><div><b>${r[0]}</b></div>${bar(r[m.i]/m.max*100,m.c)}<div class="barval">${m.fmt(r[m.i])}</div></div>`).join('')});
+
+/* ---- Engineering ---- */
+const rounds=[['Mk1','Does the layout work for students?','A loaded front end felt twitchy. Groceries warmed up in about an hour. The laptop bag fit only 13–14 inch laptops.','Built a rigid mounting platform, an insulated grocery module and a larger padded laptop bay.'],['Mk2','Can we integrate it properly?','Fit and function improved, but the grocery module could be lifted off without a key, the laptop bay seam leaked, and the bike was over the weight target.','Rebalanced the load, added keyed latches, sealed the seams, cut weight and simplified installation.'],['Mk3','Is it ready to freeze?','All 13 targets met. Weather sealing and security noted as watch items.','Mk3 becomes the design-freeze candidate for Phase 3.']];
+const mk3=[['Maximum assisted speed','20 MPH (−0 / +2)','Met'],['Range, campus commute + cargo','40–60 mi per charge (±10)','Met'],['Total mass with storage','70 lbs (−2 / +1)','Met after Mk2 weight cut'],['Loaded-bike stability','No wobble; max 1 in 20 testers','Met after load rebalance'],['Insulated grocery storage','2 hrs at 36 F','Met (Mk1 lasted about 1 hour)'],['Padded laptop storage','Fits 15.6 in laptop','Met (Mk1 fit only 13–14 in)'],['Storage security and weather','Bays dry after rain; latches hold under tamper test','Met, on watch list for Phase 3'],['Secure cup holder','12–32 oz reusable cups','Met']];
+const tests=[['Re-run the 13-target suite','Gate 2: Jan 4–22, 2027','Test bikes from sample frames and soft-tooled bays; 20+ riders','13 of 13 met','Arthi, Kirshika, Joey'],['Weather sealing (watch)','Gate 2','Long rain test on production-intent bay and grocery module','Bays stay dry','Arthi'],['Latch security (watch)','Gate 2','Tamper test: try to remove the module without a key','Latches hold','Arthi'],['Cold-weather range','Gate 2','Madison winter temperatures, full cargo','40–60 mi (±10)','Arthi'],['Loaded stability','Gate 2','Full-cargo ride test with the new tester pool; tooling held until pass','Max 1 in 20 wobble','Arthi, Joey'],['Taiwan battery qualification','Jan–Mar 2027','Capacity, cell balance, BMS, abuse test','Passes; COGS ≤ $1,246','Arthi, Nate'],['Certification','Feb 1–Apr 30, 2027','UL 2849 ($30K), CPSC 16 CFR 1512 ($6K), UL 2271 and UN 38.3 certificates','Certificates before first shipment','Arthi, Nate'],['First-article inspection','Apr 2027','First parts from frame fixtures and bay mold vs. drawings','Parts in spec; tooling approved','Arthi, Kirshika'],['Pilot build test','Apr 12–30, 2027','25 bikes on production tooling; 100% end-of-line test; time study','All 25 pass; zero critical defects','Kirshika, Arthi'],['Production test (Phase 4)','From SOP, May 9, 2027','End-of-line test every bike; first-lot audit; monthly yield','100% tested; yield tracked','Kirshika'],['Field monitoring (Phase 4)','Jul–Sep 2027','Demo fleet issues, warranty claims and ratings weekly; 30/60/90-day reviews','Issues fixed before restock','Arthi, Katelin']];
+const EV={
+ res:()=>`<div class="card"><div class="cardhead"><h3>Three prototype rounds</h3></div>${tbl(['Round','Question','What we found','What we changed'],rounds,720)}</div><div class="card" style="margin-top:16px"><div class="cardhead"><h3>Mk3 results against our KSF targets</h3><span class="tag green">13 / 13 met</span></div>${tbl(['Requirement','Target','Mk3 result'],mk3,600)}<p class="footnote">Front-end handling, cold storage, laptop fit, theft and leaks were all fixed before any money went into tooling. The two watch items are re-tested on production parts in Phase 3.</p></div>`,
+ plan:()=>`<div class="card"><div class="cardhead"><h3>Phase 3 and 4 test plan</h3></div><p class="summary-note">Every test is tied to a KSF. If a test fails, tooling or shipping for that part is held until it passes.</p>${tbl(['Test','When','How','Pass criteria','Owner'],tests,860)}</div>`,
+ batt:()=>`<div class="card"><div class="cardhead"><h3>Battery quality and traceability</h3></div><p class="summary-note">Yes, batteries can be tested before they reach us. We test at four points, and every pack carries a serial and lot number.</p><div class="loop" style="grid-template-columns:repeat(4,1fr)"><div><small>1 · FACTORY</small><b>Supplier lot test</b><p>Every lot is tested before shipping (capacity, cell balance, safety circuit) with a test report.</p></div><div><small>2 · OUTSIDE LABS</small><b>Abuse and certification</b><p>Abuse testing and UL 2849 / UL 2271 certification.</p></div><div><small>3 · ARRIVAL</small><b>Incoming inspection</b><p>Sample-test each lot at TBone. A failing lot is sent back.</p></div><div><small>4 · ASSEMBLY</small><b>Pack serial ↔ frame</b><p>We record which pack goes on which frame.</p></div></div>
+ <div class="callout" style="margin-top:14px"><b>If a pack ever fails:</b> we pull every bike from that lot and know exactly how many bikes and which owners are affected, instead of recalling the whole fleet. The KSF is 100% of packs with zero untraced.</div></div>`
+};
+seg('segEng',[{v:'res',l:'Phase 2 results'},{v:'plan',l:'Phase 3–4 test plan'},{v:'batt',l:'Battery quality'}],'res',v=>{$('engBody').innerHTML=EV[v]()});
+
+/* ---- KSF ---- */
+const ksf={
+ req:[['Maximum assisted speed','20 MPH','−0 / +2 MPH'],['Range, campus commute + cargo','40–60 mi per full charge','±10 mi'],['Total mass with standard storage','70 lbs','−2 / +1 lbs'],['Loaded-bike stability','No steering wobble with full cargo','Max 1 in 20 testers report wobble'],['Removable insulated grocery storage','2 hrs at 36 F','−2 / +3 F'],['Padded front laptop storage','Fits up to 15.6 in laptop','±0.5 in'],['Storage security and weather','Bays dry after repeated rain; keyed latches hold under tamper test','Pass / fail'],['Secure cup holder','Fits common reusable cups/bottles','12–32 oz'],['Battery lot traceability','Serial/lot number and supplier pre-ship test report on every pack','100% of packs; 0 untraced']],
+ fin:[['COGS (manufacturing / unit)','$1,246 target at Gate 3 ($1,212 with Taiwan battery)','Launch only: +12% Sales Yr 1 / +6% Yr 2'],['Price (revenue to TBone / unit)','$1,813 (MSRP $2,299)','−$31 / +$128 (moves with volume split)'],['Margin (gross margin at target COGS)','31.3%','Never below TBone 30% guideline'],['Payback after launch','1.9 years (base case)','−0.6 / +0.7 years (best 1.3 / worst 2.6)'],['Capital (remaining investment, Phases 3–4)','$230,888 ($281,088 total)','−$0 / +$0']],
+ gtm:[['Volume (bikes sold, Sales Yr 1; 5-yr plan 10,810)','800 (480 shops / 320 online)','−500 / +1,200 (worst 300 still NPV-positive)'],['Volume split (partner shops / website)','60% shops / 40% online','−5 / +6 pts shops (35–66%). Above 66%, margin falls below 30%: Go/No-Go meeting'],['Channel (active partner shops)','5 at launch; 12 by end of Sales Yr 1','−1 / +2 shops'],['Value (measured price acceptance)','58% at $2,299','−5 / +0 pts']],
+ next:[['Mk3 test suite on production-intent parts','13 of 13 targets met','2 watch items closed (weather, security)'],['Design freeze package','Install guide + partner-ready demo bike','−0 / +1 revisions'],['UL 2849 e-bike certification','Certificate before first shipment','−0 / +0'],['Pilot build','25 bikes, all pass end-of-line test','Zero critical defects']]
+};
+const ksfLab={req:'Requirements',fin:'Financials',gtm:'Go-to-market',next:'Next-phase deliverables'};
+seg('segKsf',Object.keys(ksf).map(k=>({v:k,l:ksfLab[k]})),'req',v=>{$('ksfRows').innerHTML=ksf[v].map(r=>`<tr><td class="brandcell">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')});
+function renderSplit(){
+  const s=+$('ksfSplit').value/100;const rev=s*1609+(1-s)*2119;const gm=(rev-1246)/rev*100;
+  $('ksfSplitV').textContent=Math.round(s*100)+'%';
+  $('ksfZone').firstElementChild.style.left=`calc(${s*100}% - 2px)`;
+  const inband=s>=.35&&s<=.66;
+  $('ksfOut').innerHTML=`<div><span>Revenue to TBone / bike</span><strong>${usd(rev)}</strong></div><div><span>Gross margin at $1,246 COGS</span><strong style="color:${gm<30?'var(--red)':'var(--green)'}">${gm.toFixed(1)}%</strong></div><div><span>KSF status</span><strong style="font-size:15px;color:${inband?'var(--green)':'var(--red)'}">${inband?'Within 35–66%':'Go/No-Go review'}</strong></div>`;
+}
+$('ksfSplit').addEventListener('input',renderSplit);renderSplit();
+
+/* ---- Roadmap (Gantt) ---- */
+const D0=new Date(2026,11,1),D1=new Date(2027,9,1),SPAN=(D1-D0)/864e5;
+const dt=(m,d,y)=>new Date(2000+y,m-1,d);
+const pos=d=>(d-D0)/864e5/SPAN*100;
+const G=[
+ {n:'Gate 1: Lock the architecture',p:3,s:dt(12,7,26),e:dt(12,23,26),o:'Arthi, Nate',a:'Freeze the Mk3 storage and mounting platform; confirm Base and Full configurations and KSF targets; define security and weather tests; release production-intent CAD; issue final RFQs.',d:'Configuration and KSF targets signed off; RFQs out',w:'12/07/26 – 12/23/26'},
+ {n:'Supplier readiness',p:3,s:dt(12,7,26),e:dt(4,30,27),o:'Nate, Kirshika',a:'Select suppliers with backups for motor and battery; sign supply agreements; place production POs by 03/15/27 to cover ocean freight; set incoming inspection.',d:'Agreements signed; parts on hand for pilot build',w:'12/07/26 – 04/30/27'},
+ {n:'Gate 2: Re-test on production-intent parts',p:3,s:dt(1,4,27),e:dt(1,22,27),o:'Arthi, Kirshika, Joey',a:'Build test bikes from sample frames and soft-tooled laptop bays; rerun the 13-target suite with a larger tester pool; add cold-weather range, long-duration rain and tamper tests.',d:'Every KSF re-measured; watch items closed or traded off',w:'01/04/27 – 01/22/27'},
+ {n:'Go-to-market prep',p:3,s:dt(1,4,27),e:dt(4,30,27),o:'Katelin, Joey',a:'Sign 5 Madison pilot shops; build partner program and training; build website; prepare Amazon listing (held until UL 2849); recruit ambassadors; plan move-in campaign.',d:'Shops signed; site ready; ambassadors recruited',w:'01/04/27 – 04/30/27'},
+ {n:'Design freeze',p:3,m:dt(1,25,27),o:'Arthi',a:'Release drawings for production tooling; formal change control starts.',d:'Drawings released',w:'01/25/27 (−2 / +2 weeks)'},
+ {n:'Gate 3: Prove it with students and shops',p:3,s:dt(1,25,27),e:dt(3,5,27),o:'Joey, Katelin, Arthi, Nate',a:'Student test rides and price acceptance test; shop installation walkthroughs; agree partner shop terms; check COGS against $1,111 Base / $1,246 Full.',d:'Measured price acceptance; shop term sheets signed; install guide and demo bike ready',w:'01/25/27 – 03/05/27'},
+ {n:'Tooling and capital',p:3,s:dt(1,26,27),e:dt(4,16,27),o:'Nate, Arthi, Kirshika',a:'Order frame fixtures ($45K) and laptop-bay mold ($60K) the week after freeze; sample first articles; install end-of-line tester and fixtures ($25K).',d:'All tooling approved for production',w:'01/26/27 – 04/16/27'},
+ {n:'Certification',p:3,s:dt(2,1,27),e:dt(4,30,27),o:'Arthi, Nate',a:'UL 2849 e-bike certification ($30K); CPSC 16 CFR 1512 testing ($6K); collect battery UL 2271 and UN 38.3 certificates; final labels and manual.',d:'Certificates on file before first shipment',w:'02/01/27 – 04/30/27'},
+ {n:'Operations readiness',p:3,s:dt(2,1,27),e:dt(4,30,27),o:'Kirshika',a:'Lay out the assembly cell in the TBone facility; write work instructions including accessory install; train assemblers; time study during pilot.',d:'Line ready; labor minutes confirmed',w:'02/01/27 – 04/30/27'},
+ {n:'Pilot build',p:3,s:dt(4,12,27),e:dt(4,30,27),o:'Kirshika, Arthi',a:'Build 25 bikes on production tooling; 100% end-of-line test; close all issues.',d:'25 bikes pass; they become the demo fleet',w:'04/12/27 – 04/30/27'},
+ {n:'Phase 3 exit review',p:3,m:dt(4,30,27),o:'Joey',a:'Present test report, price results, shop terms, COGS check, tooling, certification and pilot results.',d:'Approval to start production',w:'04/30/27 (−1 / +1 week)'},
+ {n:'Start of production',p:4,m:dt(5,9,27),o:'Kirshika, Nate',a:'Readiness review; start first production lot; track yield and launch COGS monthly against target.',d:'First lot built; COGS tracked',w:'05/09/27 (−5 / +2 weeks)'},
+ {n:'Shop launch',p:4,s:dt(5,10,27),e:dt(6,30,27),o:'Katelin, Kirshika, Joey',a:'Ship demo bikes and opening stock to pilot shops; train and certify an installer at each shop; open website orders 06/01/27; Amazon live once UL 2849 is confirmed.',d:'Every pilot shop stocked and trained; online sales live',w:'05/10/27 – 06/30/27'},
+ {n:'Campus launch',p:4,s:dt(7,1,27),e:dt(9,30,27),o:'Joey, Katelin, Kirshika',a:'Summer demos; move-in week activation in late August; restock shops for fall; 30 / 60 / 90-day KPI reviews.',d:'Launch KPIs reviewed monthly',w:'07/01/27 – 09/30/27 (launch goal 08/01/27)'}
+];
+let gFilter='all',gSel=-1;
+function renderGantt(){
+  const months=[];for(let m=0;m<10;m++){const a=new Date(2026,11+m,1),b=new Date(2026,12+m,1);months.push([a,(b-a)/864e5,a.toLocaleString('en',{month:'short'})+(a.getMonth()===0?" '27":'')])}
+  const cols=months.map(m=>m[1]+'fr').join(' ');
+  let acc=0;const stops=months.map(m=>{acc+=m[1];return acc/SPAN*100});
+  const grid=`linear-gradient(90deg,${stops.slice(0,-1).map(s=>`transparent calc(${s}% - 1px),#eef0f3 calc(${s}% - 1px),#eef0f3 ${s}%,transparent ${s}%`).join(',')})`;
+  let h=`<div class="ghead"><div>Workstream</div><div class="gmonths" style="grid-template-columns:${cols}">${months.map(m=>`<span>${m[2]}</span>`).join('')}</div></div>`;
+  G.forEach((g,i)=>{
+    if(gFilter!=='all'&&String(g.p)!==gFilter)return;
+    const bar=g.m?`<div class="gms" style="left:${pos(g.m)}%" title="${g.n}"></div><span class="gnote" style="left:calc(${pos(g.m)}% + 16px)">${g.w}</span>`:`<div class="gbar p${g.p}" style="left:${pos(g.s)}%;width:${Math.max(.6,pos(g.e)-pos(g.s))}%" title="${g.w}"></div>`;
+    h+=`<div class="grow riskrow ${i===gSel?'sel':''}" data-g="${i}" style="cursor:pointer"><div class="glab"><b>${g.n}</b><small>${g.o}</small></div><div class="gtrack" style="background:${grid}">${bar}</div></div>`;
+  });
+  $('gantt').innerHTML=h;
+  const g=G[gSel];
+  $('roadDetail').innerHTML=g?`<div class="grid threecol"><div><span class="lbl" style="margin-top:0">${g.n}</span><p class="summary-note" style="margin:0"><span class="tag ${g.p===3?'red':'dark'}">Phase ${g.p}</span> ${g.w}</p></div><div><span class="lbl" style="margin-top:0">Key activities</span><p class="summary-note" style="margin:0">${g.a}</p></div><div><span class="lbl" style="margin-top:0">Owner</span><p class="summary-note" style="margin:0"><b>${g.o}</b></p><span class="lbl">Done when</span><p class="summary-note" style="margin:0">${g.d}</p></div></div>`:'<p class="summary-note">Select a workstream in the timeline to see its activities, owners and completion criteria.</p>';
+}
+$('gantt').addEventListener('click',e=>{const r=e.target.closest('[data-g]');if(r){gSel=+r.dataset.g;renderGantt()}});
+seg('segRoad',[{v:'all',l:'All'},{v:'3',l:'Phase 3'},{v:'4',l:'Phase 4'}],'all',v=>{gFilter=v;renderGantt()});
+gSel=0;renderGantt();
+
+/* ---- Ratings & reviews ---- */
+const ladder=[['l0','On track','Average 4.5 or higher, no repeated complaint theme','Keep the weekly review. Reply to every review of 3 stars or fewer within 48 hours.'],['l1','Watch','Average 4.2–4.49, or any theme in 2 reviews','Tag the theme, name an owner, and bring it to the weekly review. Check the cause against the Phase 2 fixes.'],['l2','Action','Average 3.8–4.19, or the same theme in 3 or more reviews','Joey calls a fix meeting within 5 days. Engineering or Operations confirms the root cause. Brief partner shops and pause new ad spend on the affected claim.'],['l3','Critical','Average below 3.8, or any mention of safety (battery, fire, instability)','Same-day escalation to Engineering and Operations. Pull affected pack lots by serial number. Go/No-Go review before adding shops or towns. Safety follows the battery recall plan.']];
+const owners=[['Weekly ratings review and report','A / R','C','I','I','C'],['Reply to low reviews (3 stars or fewer)','A / R','R','I','I','I'],['Advertise only tested claims','A / R','I','C','I','C'],['Shop training and install guide','C','A / R','C','R','I'],['Root cause: handling, sealing, latches, range','C','I','A / R','C','I'],['Root cause: assembly or pack-lot defects','I','I','R','A / R','C'],['30/60/90-day status to TBone','A / R','R','C','C','I']];
+const cats=[['Wobble, handling, twitchy steering','Arthi','Re-run the loaded stability test; compare the lot or frame'],['Leaks, latch or theft issues','Arthi','Check seals and keyed latches; fix before restock'],['Range or battery problems','Arthi, Nate','Pack serial and lot lookup; supplier test report'],['Assembly or finish defect','Kirshika','End-of-line test records; yield by week'],['Installation, fitting or service','Katelin','Shop retraining; update the install guide'],['"Not what I expected"','Joey','Check ads and listings against tested features and range']];
+const track=[['Fix the top complaints from Phase 2 student demos','Done','Mk1 to Mk3 fixed handling, cold storage, laptop fit, theft and leaks','st-g'],['Re-test with a larger tester pool (20+ riders)','Planned','Gate 2, 01/04/27 – 01/22/27','st-n'],['Advertise only tested range and features','In progress','Message drafted; claims checked against Mk3 results','st-y'],['Train shops to fix issues quickly; install guide','Planned','Gate 3, 01/25/27 – 03/05/27; installer certified at each shop at launch','st-n'],['Ratings dashboard and weekly review','Starts at launch','Shop launch 05/10/27; website orders 06/01/27','st-n'],['Amazon listing live','On hold','Held until UL 2849 is confirmed','st-o'],['30 / 60 / 90-day reviews','Starts at launch','Campus launch 07/01/27 onward','st-n']];
+const RB={
+ thr:()=>`<div class="grid twocol"><div class="card"><div class="cardhead"><h3>Status ladder and triggers</h3></div><div class="ladder">${ladder.map(l=>`<div class="lvl ${l[0]}"><div><b>${l[1]}</b></div><div>${l[2]}</div><div><small>What we do</small>${l[3]}</div></div>`).join('')}</div><p class="footnote">Thresholds are the team's proposed targets for the plan; early on, judge by complaint themes because review counts will be small.</p></div>
+ <div class="card"><div class="cardhead"><h3>Check a rating</h3><span class="tag gold">Interactive</span></div><div class="slider" style="margin:6px 0"><span class="tiny" style="min-width:150px">Average rating</span><input type="range" id="rtAvg" min="1" max="5" step="0.1" value="4.6"><b id="rtAvgV">4.6</b></div><div class="slider" style="margin:6px 0"><span class="tiny" style="min-width:150px">Reviews sharing a theme</span><input type="range" id="rtTheme" min="0" max="8" step="1" value="0"><b id="rtThemeV">0</b></div><div class="checks"><label><input type="checkbox" id="rtSafe"> A review mentions safety (battery, fire, instability)</label></div><div id="rtOut" style="margin-top:16px"></div></div></div>`,
+ play:()=>`<div class="card"><div class="cardhead"><h3>If we get low ratings early</h3><span class="tag red">Playbook</span></div><dl class="pb"><dt>First 48 hours</dt><dd>Read the review, tag the theme and look up the order. Reply publicly and personally, thank the reviewer, and offer a fix or a shop visit. Safety mentions go to Engineering the same day.</dd><dt>Week 1</dt><dd>Group complaints by category and assign an owner for each. Check whether a lot, shop or ad claim is behind them. Report the status in the weekly review.</dd><dt>Weeks 2–4</dt><dd>Fix the cause: retrain the shop, correct the listing, or send a design or process change to Engineering or Operations. Pause new ad spend on any claim that is not holding up.</dd><dt>By 30 days</dt><dd>Tell reviewers what changed, invite updated reviews, and report status at the 30/60/90-day review. If the average stays below 4.2, Joey brings it to TBone as a Go/No-Go item.</dd></dl>
+ <div class="tplate"><b>Reply template.</b> Thanks for the honest feedback, and we're sorry the bike didn't meet your expectations. We'd like to fix this: [specific fix or shop visit]. You can reach us at [contact]. We've shared this with our engineering team so the next riders don't hit it.</div></div>
+ <div class="card" style="margin-top:16px"><div class="cardhead"><h3>Complaint to owner map</h3></div>${tbl(['Complaint theme','Owner','First check'],cats,560)}</div>`,
+ raci:()=>`<div class="card"><div class="cardhead"><h3>Who does what</h3><span class="tiny">A = accountable · R = responsible · C = consulted · I = informed</span></div><div class="tablewrap"><table class="raci" style="min-width:640px"><thead><tr><th>Activity</th><th>Joey (Marketing &amp; PM)</th><th>Katelin (Sales)</th><th>Arthi (Eng.)</th><th>Kirshika (Ops)</th><th>Nate (Proc.)</th></tr></thead><tbody>${owners.map(r=>`<tr><td class="brandcell">${r[0]}</td>${r.slice(1).map(c=>`<td class="${c.charAt(0)==='A'?'A':c==='R'?'R':c}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`,
+ stat:()=>`<div class="card"><div class="cardhead"><h3>Status of the mitigation plan</h3><span class="tag gold">In progress (Phase 4 start)</span></div><div class="tablewrap"><table style="min-width:640px"><thead><tr><th>Action</th><th>Status</th><th>Detail</th></tr></thead><tbody>${track.map(t=>`<tr><td class="brandcell">${t[0]}</td><td><span class="statuspill ${t[3]}">${t[1]}</span></td><td>${t[2]}</td></tr>`).join('')}</tbody></table></div></div>`
+};
+function bindRating(){
+  const f=()=>{const a=+$('rtAvg').value,t=+$('rtTheme').value,s=$('rtSafe').checked;$('rtAvgV').textContent=a.toFixed(1);$('rtThemeV').textContent=t;
+    let i=0;if(a<4.5||t>=2)i=1;if(a<4.2||t>=3)i=2;if(a<3.8||s)i=3;const L=ladder[i];const c=['st-g','st-y','st-o','st-r'][i];
+    $('rtOut').innerHTML=`<span class="statuspill ${c}">${L[1]}</span><p class="summary-note" style="margin-top:10px">${L[3]}</p>`};
+  ['rtAvg','rtTheme'].forEach(i=>$(i).addEventListener('input',f));$('rtSafe').addEventListener('change',f);f();
+}
+seg('segRat',[{v:'thr',l:'Thresholds'},{v:'play',l:'Response playbook'},{v:'raci',l:'Owners'},{v:'stat',l:'Plan status'}],'thr',v=>{$('ratBody').innerHTML=RB[v]();if(v==='thr')bindRating()});
 })();
 
 /* ===== Load-up sequence ===== */
